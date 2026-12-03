@@ -1,6 +1,6 @@
 ## Hello, I'm Raf Joseph (`raf-src`)
 
-Full-Stack Developer in Training | Building responsive web apps and data-driven projects with **HTML5**, **CSS3**, **Bootstrap 5**, **JavaScript**, **Python**, and **SQL**.
+Full-Stack Developer in Training | Building responsive web apps and data-driven projects with **Python**, **Django**, **PostgreSQL**, **JavaScript**, **HTML5**, **CSS3**, **Bootstrap 5**, and **SQL**.
 
 ---
 
